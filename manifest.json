@@ -55,7 +55,7 @@
     {
       "path": "CMakePresets.json",
       "role": "build",
-      "sha256": "f0f4b166327f760d59941caf5dad48726287c37612831a331e3a2fcd93e5db39"
+      "sha256": "f7909bd4c8f1bf7befa2b8cb5effc1ae8314717134312d3c44f7c484d081c80e"
     },
     {
       "path": "LICENSE",
@@ -65,7 +65,7 @@
     {
       "path": "README.md",
       "role": "meta",
-      "sha256": "d54d766f821b93b5c2287da6d033ac5111166f0a530ee9c41cc36e14393ac053"
+      "sha256": "68e13a1844d388545c01d0a8f43e3f27a86203b11d93d0d6f930c8cafc21dd15"
     },
     {
       "path": "SUPPORT.md",
@@ -80,7 +80,7 @@
     {
       "path": "assignments/005_ports_ncurses/CMakeLists.txt",
       "role": "build",
-      "sha256": "ea7a0c1e2401df2d1d9348f92417975f2bf6ad002633d06c4727b106c41708ba"
+      "sha256": "60ab903c27dc40a477ab3a2c012f463157a7c89e319cb3b7dee967b1499ab4a4"
     },
     {
       "path": "assignments/005_ports_ncurses/GameAction.hpp",
@@ -208,6 +208,16 @@
       "sha256": "ae752ad7914c12bed4b5836ad5e8e309dfe7cb7ab14779d97fc66d62d21af3a0"
     },
     {
+      "path": "cmake/CheckVplCases.cmake",
+      "role": "provided",
+      "sha256": "d893caf4a82defdee8bcf826b350a880b76dbe52a45ce1495dd70d253ce16389"
+    },
+    {
+      "path": "cmake/RunCaseRunnerSmoke.cmake",
+      "role": "provided",
+      "sha256": "b9a84a6629f2fc5db580e69c5fdf33db77939723ab85ab853a2173bd8e92c397"
+    },
+    {
       "path": "cmake/SfmlSetup.cmake",
       "role": "build",
       "sha256": "722fb2b1e6cd9f34c4ec5de0500364328c6f4c2de4360084362411a99a30c00e"
@@ -235,12 +245,12 @@
     {
       "path": "docs/student_workflow.md",
       "role": "meta",
-      "sha256": "65fdd1024fe4aadc4c160d5bef733b0866d7b56ba3a337f94c8fa6d94806cbc0"
+      "sha256": "2b8c6fb2ad84109182045bb6f947aae5df0ebb089e3901f3a08466cbbb7ea3f7"
     },
     {
       "path": "docs/troubleshooting.md",
       "role": "meta",
-      "sha256": "01ed09335c419ea5381b24680a4a62c5c7af07e445cac6f82e43e379f6db9c0c"
+      "sha256": "3b5ba415f713b0a4710ee563c6b4363f28133f676590e605c8cd6a42f5797ea4"
     },
     {
       "path": "scripts/self_test.sh",
@@ -264,11 +274,11 @@
     }
   ],
   "summary": {
-    "total": 52,
+    "total": 54,
     "by_role": {
       "meta": 14,
       "build": 13,
-      "provided": 21,
+      "provided": 23,
       "student": 2,
       "case": 1,
       "test": 1

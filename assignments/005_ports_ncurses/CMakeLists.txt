@@ -17,6 +17,20 @@ target_include_directories(tetris005_core PUBLIC
 add_executable(case_runner_005 main.cpp)
 target_link_libraries(case_runner_005 PRIVATE tetris005_core)
 
+add_test(
+    NAME assignment_005_cases_present
+    COMMAND ${CMAKE_COMMAND}
+        -DCASE_FILE=${CMAKE_CURRENT_SOURCE_DIR}/cases/vpl_evaluate.cases
+        -DMIN_CASES=4
+        -P ${CMAKE_SOURCE_DIR}/cmake/CheckVplCases.cmake
+)
+add_test(
+    NAME case_runner_005_smoke
+    COMMAND ${CMAKE_COMMAND}
+        -DRUNNER=$<TARGET_FILE:case_runner_005>
+        -P ${CMAKE_SOURCE_DIR}/cmake/RunCaseRunnerSmoke.cmake
+)
+
 if(BUILD_NCURSES_ADAPTER)
     set(CURSES_NEED_NCURSES TRUE)
     find_package(Curses)
@@ -55,6 +69,7 @@ if(BUILD_NCURSES_ADAPTER)
             ${NCURSES_HEADER_INCLUDE_DIR}
             ${CMAKE_CURRENT_SOURCE_DIR}/adapters/ncurses
         )
+        add_dependencies(tetris005_ncurses case_runner_005)
         target_link_libraries(tetris005_ncurses PRIVATE tetris005_core ${TETRIS005_CURSES_LIBRARIES})
     else()
         message(WARNING "BUILD_NCURSES_ADAPTER=ON but Curses not found or main_ncurses.cpp missing — skipping tetris005_ncurses")
@@ -72,6 +87,7 @@ if(BUILD_SFML_RENDERER)
         target_include_directories(tetris005_sfml_app PRIVATE
             ${CMAKE_CURRENT_SOURCE_DIR}/adapters/sfml
         )
+        add_dependencies(tetris005_sfml_app case_runner_005)
         target_link_libraries(tetris005_sfml_app PRIVATE
             tetris005_core
             SFML::Graphics

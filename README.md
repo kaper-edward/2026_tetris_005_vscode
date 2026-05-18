@@ -22,10 +22,12 @@ VSCode에서 CMake Tools 확장이 `default` preset으로 자동 configure합니
 ```bash
 cmake --preset default
 cmake --build build/default
+ctest --test-dir build/default --output-on-failure
 bash scripts/self_test.sh
 ```
 
-초기 skeleton 상태에서는 self-test가 실패할 수 있습니다. 두 학생 파일을 완성한 뒤 PASS가 나와야 합니다.
+`ctest`는 repo 구성, case 파일 존재, case runner 기본 동작을 확인하는 smoke test입니다. 초기 skeleton 상태에서도 통과해야 합니다.
+`scripts/self_test.sh`는 `cases/vpl_evaluate.cases`의 VPL-style regression을 실행합니다. 초기 skeleton 상태에서는 실패하는 것이 정상이고, 두 학생 파일을 완성한 뒤 PASS가 나와야 합니다.
 
 ## Build Presets
 
@@ -47,6 +49,14 @@ cmake --build build/sfml --target tetris005_sfml_app
 ```
 
 `sfml` preset은 system SFML 3.x가 있으면 먼저 사용하고, 없으면 SFML 3.1.0 source를 GitHub에서 받아 빌드합니다. 005에서는 SFML Graphics/Window/System만 사용하므로 SFML Network 관련 MbedTLS/Libssh2 의존성은 필요하지 않습니다.
+
+각 preset 빌드 후 아래처럼 smoke test를 실행할 수 있습니다.
+
+```bash
+ctest --test-dir build/default --output-on-failure
+ctest --test-dir build/ncurses --output-on-failure
+ctest --test-dir build/sfml --output-on-failure
+```
 
 ## Platform Setup
 

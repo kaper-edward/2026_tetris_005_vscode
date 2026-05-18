@@ -24,8 +24,12 @@ assignments/005_ports_ncurses/app/LocalGameApp.cpp
 1. `RenderSnapshot.cpp`의 변환/직렬화 함수를 완성합니다.
 2. `LocalGameApp.cpp`의 `singleTick()`과 `run()`을 완성합니다.
 3. `cmake --build build/default`로 컴파일합니다.
-4. `bash scripts/self_test.sh`로 VPL-style case를 확인합니다.
-5. PASS 후 VPL에 두 파일만 제출합니다.
+4. `ctest --test-dir build/default --output-on-failure`로 repo smoke test를 확인합니다.
+5. `bash scripts/self_test.sh`로 VPL-style case를 확인합니다.
+6. PASS 후 VPL에 두 파일만 제출합니다.
+
+`ctest`는 case 파일이 들어 있고 case runner가 최소 동작하는지 보는 smoke test입니다. skeleton 상태에서도 통과해야 합니다.
+`self_test.sh`는 실제 VPL-style regression이므로 skeleton 상태에서는 실패하고, 두 학생 파일을 구현한 뒤 통과해야 합니다.
 
 ## 3. 직접 플레이
 

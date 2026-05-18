@@ -43,3 +43,5 @@ MSYS2 UCRT64 터미널에서 실행하거나, `C:\msys64\ucrt64\bin`이 PATH 앞
 assignments/005_ports_ncurses/app/RenderSnapshot.cpp
 assignments/005_ports_ncurses/app/LocalGameApp.cpp
 ```
+
+`ctest --test-dir build/<preset> --output-on-failure`는 full regression이 아니라 repo smoke test입니다. 이 테스트가 실패하면 빌드 설정, case 파일, 또는 case runner 기본 동작을 먼저 확인해야 합니다.
