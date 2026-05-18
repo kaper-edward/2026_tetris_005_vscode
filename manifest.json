@@ -55,7 +55,7 @@
     {
       "path": "CMakePresets.json",
       "role": "build",
-      "sha256": "f7909bd4c8f1bf7befa2b8cb5effc1ae8314717134312d3c44f7c484d081c80e"
+      "sha256": "5f40ade3a7fb24c99223603d721465d823dfdbf835494c3189de2a4ecf2be396"
     },
     {
       "path": "LICENSE",
@@ -165,7 +165,7 @@
     {
       "path": "assignments/005_ports_ncurses/main_sfml.cpp",
       "role": "provided",
-      "sha256": "53be42e310e39eab77d9c71f9945de36e85d352b5c1c5d568d68e6a80f19aef1"
+      "sha256": "59accf251861bbdfd25eeaf3ed8bcddc973f534810b00d0c0c9b78250260994b"
     },
     {
       "path": "assignments/005_ports_ncurses/ports/IInput.hpp",
@@ -230,7 +230,7 @@
     {
       "path": "docs/platform_setup_macos.md",
       "role": "meta",
-      "sha256": "3a5b51be011e22f1120090f806457111c597e427bd7cc6a029b5ffd323224dd0"
+      "sha256": "f9928edada6984abd918e30911122d8d5ec12ad126e71e4816f96ea484e7e879"
     },
     {
       "path": "docs/platform_setup_windows_msys2.md",
@@ -250,7 +250,7 @@
     {
       "path": "docs/troubleshooting.md",
       "role": "meta",
-      "sha256": "3b5ba415f713b0a4710ee563c6b4363f28133f676590e605c8cd6a42f5797ea4"
+      "sha256": "f1ee756c465221ad066282b6d76d71340a1d611cfbc61e3549bbc8176f5e6c76"
     },
     {
       "path": "scripts/self_test.sh",

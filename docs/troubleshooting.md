@@ -45,3 +45,12 @@ assignments/005_ports_ncurses/app/LocalGameApp.cpp
 ```
 
 `ctest --test-dir build/<preset> --output-on-failure`는 full regression이 아니라 repo smoke test입니다. 이 테스트가 실패하면 빌드 설정, case 파일, 또는 case runner 기본 동작을 먼저 확인해야 합니다.
+
+## SFML 앱이 폰트를 찾지 못함
+
+SFML 앱은 `TETRIS005_FONT` 환경변수를 먼저 확인하고, Linux/macOS/Windows의 일반 시스템 폰트 후보를 순서대로 찾습니다. 그래도 exit 2가 나오면 직접 `.ttf` 파일을 지정하세요.
+
+```bash
+export TETRIS005_FONT="/System/Library/Fonts/Supplemental/Arial.ttf"
+./build/sfml/assignments/005_ports_ncurses/tetris005_sfml_app
+```

@@ -33,6 +33,13 @@ cmake --build build/sfml-sdk --target tetris005_sfml_app
 
 005는 SFML Network를 사용하지 않으므로 MbedTLS/Libssh2 설치가 필요하지 않습니다.
 
+SFML 앱은 실행 시 macOS 기본 폰트 후보를 자동으로 찾습니다. 별도 폰트를 쓰려면:
+
+```bash
+export TETRIS005_FONT="/System/Library/Fonts/Supplemental/Arial.ttf"
+./build/sfml-sdk/assignments/005_ports_ncurses/tetris005_sfml_app
+```
+
 ## 검증
 
 ```bash
