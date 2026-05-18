@@ -1,0 +1,4 @@
+schema_version: "1.0"
+student_files:
+  - assignments/005_ports_ncurses/app/RenderSnapshot.cpp
+  - assignments/005_ports_ncurses/app/LocalGameApp.cpp

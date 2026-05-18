@@ -1,0 +1,78 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "CMake: configure (default)",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--preset", "default"],
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "CMake: configure (Windows MSYS2)",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--preset", "default-windows-msys2"],
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "CMake: configure (ncurses)",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--preset", "ncurses"],
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "CMake: configure (sfml)",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--preset", "sfml"],
+      "problemMatcher": [],
+      "group": "build",
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "CMake: build (default)",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--build", "build/default"],
+      "problemMatcher": ["$gcc"],
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "CMake: build (ncurses)",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--build", "build/ncurses", "--target", "tetris005_ncurses"],
+      "problemMatcher": ["$gcc"],
+      "group": "build"
+    },
+    {
+      "label": "CMake: build (sfml)",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--build", "build/sfml", "--target", "tetris005_sfml_app"],
+      "problemMatcher": ["$gcc"],
+      "group": "build"
+    },
+    {
+      "label": "Run self-test",
+      "type": "shell",
+      "command": "bash",
+      "args": ["scripts/self_test.sh"],
+      "problemMatcher": [],
+      "group": "test"
+    },
+    {
+      "label": "Verify manifest",
+      "type": "shell",
+      "command": "bash",
+      "args": ["scripts/verify_manifest.sh"],
+      "problemMatcher": [],
+      "group": "test"
+    }
+  ]
+}

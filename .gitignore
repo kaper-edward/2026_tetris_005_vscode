@@ -1,0 +1,16 @@
+build/
+build-*/
+out/
+.cache/
+.cmake/
+reviews/
+review_prompt.md
+CMakeUserPresets.json
+*.o
+*.obj
+*.exe
+*.dSYM/
+.DS_Store
+Thumbs.db
+.vscode/ipch/
+compile_commands.json

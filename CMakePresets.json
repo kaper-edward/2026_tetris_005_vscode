@@ -1,0 +1,75 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": { "major": 3, "minor": 28, "patch": 0 },
+  "configurePresets": [
+    {
+      "name": "_base",
+      "hidden": true,
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Debug" }
+    },
+    {
+      "name": "default",
+      "displayName": "Default (case runner only)",
+      "inherits": "_base"
+    },
+    {
+      "name": "default-windows-msys2",
+      "displayName": "Default (Windows MSYS2 UCRT64)",
+      "inherits": "_base",
+      "cacheVariables": {
+        "CMAKE_C_COMPILER": "C:/msys64/ucrt64/bin/gcc.exe",
+        "CMAKE_CXX_COMPILER": "C:/msys64/ucrt64/bin/g++.exe"
+      },
+      "condition": { "type": "equals", "lhs": "${hostSystemName}", "rhs": "Windows" }
+    },
+    {
+      "name": "ncurses",
+      "displayName": "ncurses adapter for assignment 005",
+      "inherits": "default",
+      "cacheVariables": {
+        "BUILD_NCURSES_ADAPTER": "ON"
+      }
+    },
+    {
+      "name": "sfml",
+      "displayName": "SFML adapter for assignment 005",
+      "inherits": "default",
+      "cacheVariables": {
+        "BUILD_SFML_RENDERER": "ON"
+      }
+    },
+    {
+      "name": "sfml-sdk",
+      "displayName": "SFML adapter using local SFML_ROOT SDK",
+      "inherits": "sfml",
+      "cacheVariables": {
+        "CMAKE_PREFIX_PATH": "$env{SFML_ROOT}"
+      }
+    },
+    {
+      "name": "all",
+      "displayName": "All optional 005 adapters (ncurses + SFML)",
+      "inherits": "sfml",
+      "cacheVariables": {
+        "BUILD_NCURSES_ADAPTER": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "default", "configurePreset": "default" },
+    { "name": "default-windows-msys2", "configurePreset": "default-windows-msys2" },
+    { "name": "ncurses", "configurePreset": "ncurses" },
+    { "name": "sfml", "configurePreset": "sfml" },
+    { "name": "sfml-sdk", "configurePreset": "sfml-sdk" },
+    { "name": "all", "configurePreset": "all" }
+  ],
+  "testPresets": [
+    {
+      "name": "default",
+      "configurePreset": "default",
+      "output": { "outputOnFailure": true },
+      "execution": { "noTestsAction": "error", "stopOnFailure": false }
+    }
+  ]
+}

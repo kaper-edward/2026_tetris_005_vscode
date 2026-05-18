@@ -1,0 +1,277 @@
+{
+  "schema_version": "1.0",
+  "project": "2026_tetris_005_vscode",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "role": "meta",
+      "sha256": "c4539ec8bddaf9454f70b82889d3a19b16d96a68a9a7c96003bb774fc7b632b5"
+    },
+    {
+      "path": ".gitignore",
+      "role": "meta",
+      "sha256": "c53516f060125832b0730bba254cafa00f3f3a3634617c71c2a0c55d5bdd316a"
+    },
+    {
+      "path": ".vscode/c_cpp_properties.json",
+      "role": "build",
+      "sha256": "3721fbb1cae674412d8988fb76d9c648948f5086308657b32a12a0210a69086f"
+    },
+    {
+      "path": ".vscode/extensions.json",
+      "role": "build",
+      "sha256": "be3b8d9bd8e46a57321d1fbf6c7de39917080077becfb966a5c59d3d18bf4069"
+    },
+    {
+      "path": ".vscode/launch.json",
+      "role": "build",
+      "sha256": "31a030bf2e2074785a71084e040c1fb4a40f39826090217696c4e2035f817dd3"
+    },
+    {
+      "path": ".vscode/settings.json",
+      "role": "build",
+      "sha256": "b07b4ee2d5c0b881a9db8fee67f47d6fc61422fd9d774f8dbed2db6be8e62fca"
+    },
+    {
+      "path": ".vscode/tasks.json",
+      "role": "build",
+      "sha256": "977510e9a688b6bc6c4cffa45a3cc8d65dbb1589d7ffeb1b93496ee37c3c2890"
+    },
+    {
+      "path": "ACADEMIC_INTEGRITY.md",
+      "role": "meta",
+      "sha256": "1ad23a866f36c08226708028e3a605013b8b14ad1dbf669c558f104e3f4b300f"
+    },
+    {
+      "path": "AI_POLICY.md",
+      "role": "meta",
+      "sha256": "04f5038a797b15edc4ed44b5cf1e99f4688932ebe3d4907ff4936e098108d3d3"
+    },
+    {
+      "path": "CMakeLists.txt",
+      "role": "build",
+      "sha256": "80e452808171c819b98d101919de4f0b5640b370872aa1471287a011f95e8a39"
+    },
+    {
+      "path": "CMakePresets.json",
+      "role": "build",
+      "sha256": "f0f4b166327f760d59941caf5dad48726287c37612831a331e3a2fcd93e5db39"
+    },
+    {
+      "path": "LICENSE",
+      "role": "meta",
+      "sha256": "73ba5e9283104951b786c42e9529913b98681d8737cd8ed398e4bf1a6ae78948"
+    },
+    {
+      "path": "README.md",
+      "role": "meta",
+      "sha256": "d54d766f821b93b5c2287da6d033ac5111166f0a530ee9c41cc36e14393ac053"
+    },
+    {
+      "path": "SUPPORT.md",
+      "role": "meta",
+      "sha256": "2de1483e7b08e2f6710d5cf3811e1db266072ee0b85972ef6eb4895937b246c5"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "role": "meta",
+      "sha256": "253ef3e448db09079c74eeb8941bf1af6c0c3b8564dec4b42846e067edbaa487"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/CMakeLists.txt",
+      "role": "build",
+      "sha256": "ea7a0c1e2401df2d1d9348f92417975f2bf6ad002633d06c4727b106c41708ba"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/GameAction.hpp",
+      "role": "provided",
+      "sha256": "70c5ab3b25495f014ce1bfdbbf8f620afc0240243dc88f68450217477e906950"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/adapters/ncurses/NcursesInput.cpp",
+      "role": "provided",
+      "sha256": "dc3b38ecd42265433c6969506dc493c22b82980d723822837799c0613fd855ce"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/adapters/ncurses/NcursesInput.hpp",
+      "role": "provided",
+      "sha256": "9fd21cf4aa5834eb3941b5d06e108cc82b63426738b0d9b1ea7e78ae80ad015b"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/adapters/ncurses/NcursesRenderer.cpp",
+      "role": "provided",
+      "sha256": "b579be21a8087844e5dfd18893a328efc1980668f9812c2c6e32e5c3add3e777"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/adapters/ncurses/NcursesRenderer.hpp",
+      "role": "provided",
+      "sha256": "b80c936506732536521f45cd145117ca194714b6e7b2e067b1f7cd4bc0ee89b9"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/adapters/sfml/SfmlInput.cpp",
+      "role": "provided",
+      "sha256": "a048842dfdab0821ce79548503963be13da36771d3ab62615dc21f22bdf02df5"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/adapters/sfml/SfmlInput.hpp",
+      "role": "provided",
+      "sha256": "f9fa7eccfc94fd35c07ed8c5476904e3595f8c87144bb925a91d9e57f4999830"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/adapters/sfml/SfmlRenderer.cpp",
+      "role": "provided",
+      "sha256": "2fdabda07eded98210069760673aa06ddc49a3a668e54a308043247e0f0377d1"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/adapters/sfml/SfmlRenderer.hpp",
+      "role": "provided",
+      "sha256": "0da0a2fbcbbdce783fca7b8d76637f6d9d2562f56f3a21b8d50a5ce6298398fd"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/app/LocalGameApp.cpp",
+      "role": "student",
+      "sha256": "8fb86e15dbc5f4b22495fba2311b85b1b1d5aa0f586b10e398a2127d060e1f99"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/app/LocalGameApp.hpp",
+      "role": "provided",
+      "sha256": "01ee932711d2e249c7c4be7f9620bcaadc71daef6cbde0b973db74058de44ee6"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/app/RenderSnapshot.cpp",
+      "role": "student",
+      "sha256": "267af132e709b7a54cf72cb510211afa401e384b8834d2599c5f8ddac8dd8dfd"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/app/RenderSnapshot.hpp",
+      "role": "provided",
+      "sha256": "f6ff296b73577b92b3da39fbf48957ea6bfc5368fc2872623456d91105b7daac"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/cases/vpl_evaluate.cases",
+      "role": "case",
+      "sha256": "9f32e3edf12e639b53aff01ef842effc9cb3b85a2ac9128cfc2ad3ca523a1fcb"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/main.cpp",
+      "role": "provided",
+      "sha256": "79d6fd49b0940db00e64de8a3cab003ed07cfa94218d45858359ecf4634574e3"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/main_ncurses.cpp",
+      "role": "provided",
+      "sha256": "55b3fe31d16e36aef0f7b6dfc626e7b7857a1a5a3472e8d05504c0590d6b2478"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/main_sfml.cpp",
+      "role": "provided",
+      "sha256": "53be42e310e39eab77d9c71f9945de36e85d352b5c1c5d568d68e6a80f19aef1"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/ports/IInput.hpp",
+      "role": "provided",
+      "sha256": "5d76690e6ff1292edf11529ecf57cf7007658d3ad4a0e63a8f277bf7b5e39825"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/ports/IRenderer.hpp",
+      "role": "provided",
+      "sha256": "e63e458f56cc5c3344747ddcc7f7503ccec4396854224fdb039a2560c6b92abd"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/ports/RecordingInput.hpp",
+      "role": "provided",
+      "sha256": "c81b4c8e473d5e3c14b255b75b90e6bf93ea74d12785794a5c245592a5c65871"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/ports/ReplayInput.hpp",
+      "role": "provided",
+      "sha256": "95a88fd76b78aeeb5bfe554f652ace19c3295fcff6640536397e783976ddce9e"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/ports/TestRenderers.hpp",
+      "role": "provided",
+      "sha256": "4e33b35b6278e0ec4bfdefe84306c35427571049aae3bcd7ad0933e61afd0288"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/tests/test_assignment_005.cpp",
+      "role": "test",
+      "sha256": "e4956cd89b218acccbfda411cc154fb14a2228250af34c37e96d147c2edffd27"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/tetris.cpp",
+      "role": "provided",
+      "sha256": "da6fe6c464f8247559ee310cf39231a64dc5e3d662d07d3d403fce22000ec9d6"
+    },
+    {
+      "path": "assignments/005_ports_ncurses/tetris.h",
+      "role": "provided",
+      "sha256": "ae752ad7914c12bed4b5836ad5e8e309dfe7cb7ab14779d97fc66d62d21af3a0"
+    },
+    {
+      "path": "cmake/SfmlSetup.cmake",
+      "role": "build",
+      "sha256": "722fb2b1e6cd9f34c4ec5de0500364328c6f4c2de4360084362411a99a30c00e"
+    },
+    {
+      "path": "docs/platform_setup_linux.md",
+      "role": "meta",
+      "sha256": "d7b6635f93b31be5d3d0b35bcca0401d9f5b23b4337d514f637069f69207c7bb"
+    },
+    {
+      "path": "docs/platform_setup_macos.md",
+      "role": "meta",
+      "sha256": "3a5b51be011e22f1120090f806457111c597e427bd7cc6a029b5ffd323224dd0"
+    },
+    {
+      "path": "docs/platform_setup_windows_msys2.md",
+      "role": "meta",
+      "sha256": "97a6e4c00456ec4af9fccecc37762240e94aba35b465010d4f085f4d6816c6b7"
+    },
+    {
+      "path": "docs/provided_files.md",
+      "role": "meta",
+      "sha256": "dd3c287729812c0ea4a450497ac74454f0fbccf398d30f2457d0070990098414"
+    },
+    {
+      "path": "docs/student_workflow.md",
+      "role": "meta",
+      "sha256": "65fdd1024fe4aadc4c160d5bef733b0866d7b56ba3a337f94c8fa6d94806cbc0"
+    },
+    {
+      "path": "docs/troubleshooting.md",
+      "role": "meta",
+      "sha256": "01ed09335c419ea5381b24680a4a62c5c7af07e445cac6f82e43e379f6db9c0c"
+    },
+    {
+      "path": "scripts/self_test.sh",
+      "role": "build",
+      "sha256": "d9a4c6f192d2d6c7d70c32ba5ce1e0ffbf45c43b556bf24d58920e18d65e3099"
+    },
+    {
+      "path": "scripts/verify_manifest.sh",
+      "role": "build",
+      "sha256": "b4bdbba8d43c26cb4336aaf1227e4027d950296261a741cf10f324a7a3f873ea"
+    },
+    {
+      "path": "scripts/write_manifest.py",
+      "role": "build",
+      "sha256": "d000d0bd3fbd535107a0f687380a1c32fcb1987be3a7323080d7f251dd41f42a"
+    },
+    {
+      "path": "tools/file_classification.yaml",
+      "role": "build",
+      "sha256": "94a43d211d04e264cd50492f562ba73411035a147c7317df6147e9505cbd2202"
+    }
+  ],
+  "summary": {
+    "total": 52,
+    "by_role": {
+      "meta": 14,
+      "build": 13,
+      "provided": 21,
+      "student": 2,
+      "case": 1,
+      "test": 1
+    }
+  }
+}
